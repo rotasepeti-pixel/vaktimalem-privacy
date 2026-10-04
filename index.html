@@ -37,7 +37,7 @@
   }
   h2 {
     color: var(--gold);
-
+    font-size: 18px;
     margin: 32px 0 8px;
   }
   p {
@@ -59,36 +59,41 @@
 <body>
   <div class="wrap">
     <h1>VAKTİ ÂLEM — Gizlilik Politikası</h1>
-    <p class="updated">Son güncelleme: Ağust
+    <p class="updated">Son güncelleme: Ekim 2026</p>
 
     <div class="card">
       <h2>1. Hangi Verileri Topluyoruz</h2>
-      <p>VAKTİ ÂLEM, size doğru namaz vakitlızca konum bilginizi (il/ilçe düzeyinde)kullanır. Bu veri, cihazınızın GPS'i veya siz elle bir şehir seçtiğinizde belirlenir. Ad, e-posta, telefon numarası gibi herhangi bir kişisel kimlik bilgisi top
+      <p>VAKTİ ÂLEM'i kullanmak için hesap açmanız gerekmez; adınız, e-posta adresiniz veya telefon numaranız istenmez. Uygulama yalnızca işlevleri için gereken en az veriyi kullanır: namaz vakitleri için konumunuz (cihazınızda kalır), duyurular için anonim bir bildirim kimliği (OneSignal) ve yalnızca Hatim Halkası özelliğini kullanırsanız, bu özelliğe ait halka bilgileri (Supabase). Bu verilerin her biri aşağıda ayrıca açıklanmıştır.</p>
 
-      <h2>2. Konum Verisi Nasıl Kullanılır</
-      <p>Konumunuz yalnızca en yakın il/ilçe için namaz vakitlerini hesaplamak amacıyla kullanılır. Konum bilginiz
-sürekli takip edilmez; yalnızca siz "Konum Gzda veya uygulamayı ilk kez açtığınızda birkez alınır. Konum tercihiniz yalnızca kendi cihazınızda saklanır, herhangi bir sunucuya kaydedilmez.</p>
+      <h2>2. Konum Verisi</h2>
+      <p>Konumunuz, bulunduğunuz il/ilçenin namaz vakitlerini göstermek için kullanılır. Sürekli takip edilmez; yalnızca uygulamayı ilk açtığınızda veya "Konum Güncelle"ye dokunduğunuzda bir kez alınır. Konum tercihiniz yalnızca cihazınızda saklanır. Koordinatların il/ilçe adına çevrilmesi, telefonunuzun kendi konum servisi (Android'de Google) tarafından yapılır. "Yakındaki Camiler" özelliğini kullandığınızda, çevrenizdeki camileri listeleyebilmek için yaklaşık konumunuz OpenStreetMap'in harita servislerine (Overpass) gönderilir; bu istekte kimliğinizi belirleyen hiçbir bilgi bulunmaz ve konumunuz tarafımızca saklanmaz.</p>
 
       <h2>3. Bildirimler</h2>
-      <p>Ezan vakti girdiğinde ve vakte 15 dlmemiz için işletim sisteminizden bildirimizni isteriz. Bu izni istediğiniz zaman uygulama içinden veya telefonunuzun sistem ayarlarından kapatabilirsiniz.</p>
+      <p>Ezan vakti, vakitten önceki hatırlatma, Perşembeyi Cumaya bağlayan gece gönderilen sessiz Cuma mesajı hatırlatması ve Hatim Halkası'nda aldığınız cüz için okuma hatırlatması tamamen cihazınızda oluşturulur; bu bildirimler için hiçbir sunucuya veri gönderilmez. Ezan ve uyarı sesleri uygulamanın içinde gelir. Önemli duyuruları iletmek için OneSignal altyapısı üzerinden anlık bildirim gönderebiliriz. Bildirimleri uygulama içinden veya telefonunuzun ayarlarından istediğiniz zaman kapatabilirsiniz.</p>
 
-      <h2>4. Üçüncü Taraf Servisler</h2>                                                                                   <p>Namaz vakitleri, T.C. Diyanet İşlerrine dayanan bir API üzerinden alınır. Buistekler yalnızca seçtiğiniz il/ilçe bilgisini içerir; herhangi bir kişisel veya kimliğinizi belirleyici bilgi       gönderilmez.</p>
-      <p>Ayrıca push bildirimleri için <strong>OneSignal</strong> altyapısını kullanıyoruz. Bu servis, bildirim      gönderebilmek için cihazınıza anonim bir pusi kişisel olarak tanımlamaz.</p>
-                                                                                                                           <h2>5. Veri Paylaşımı ve Satışı</h2>
-      <p>Topladığımız hiçbir veri üçüncü taraflarla paylaşılmaz, satılmaz veya reklam amacıyla kullanılmaz. Uygulama içinde reklam ağı veya analitik/izleme yazıl
+      <h2>4. Hatim Halkası</h2>
+      <p>Bu özellik isteğe bağlıdır ve yalnızca kullandığınızda veri işler. Halka kurduğunuzda veya bir halkaya katıldığınızda, Supabase altyapısı sizin için e-posta veya telefon gerektirmeyen anonim bir kullanıcı kimliği oluşturur. Saklanan bilgiler şunlardır: halkada görünmesini istediğiniz takma ad, halkanın adı ve niyeti, "kimin için" alanına yazdığınız ad (ör. vefat eden veya şifa dilenen bir yakınınız), hangi cüzü aldığınız/okuduğunuz ve bunların zamanı, halka üyelikleriniz ve gönderdiğiniz şikâyetler. Bu bilgileri yalnızca aynı halkanın üyeleri görebilir; halka dışındaki kimse göremez. Lütfen "kimin için" alanına yalnızca paylaşmaktan rahatsızlık duymayacağınız bilgileri yazın. Veriler Supabase'in Avrupa Birliği'ndeki (Frankfurt, Almanya) sunucularında, şifreli bağlantı (HTTPS) üzerinden tutulur. Bir davet linkiyle uygulamayı yüklediğinizde, sizi doğru halkaya yönlendirebilmek için Google Play'in yükleme kaynağı bilgisi (install referrer) bir kez okunur; bu bilgi reklam veya takip amacıyla kullanılmaz. Panonuz (kopyaladığınız metin) yalnızca davet kodu için "Yapıştır" butonuna dokunduğunuzda okunur.</p>
 
-      <h2>6. Veri Güvenliği ve Saklama</h2>
-      <p>Konum tercihiniz ve bildirim ayarlarınız yalnızca cihazınızın yerel deposunda tutulur. Uygulamayı
-cihazınızdan kaldırdığınızda bu veriler de s
+      <h2>5. Paylaşım Özellikleri</h2>
+      <p>Vakit kartları ve Cuma mesajı kartları tamamen cihazınızda oluşturulur. Bir kartı veya metni paylaştığınızda, içerik yalnızca sizin seçtiğiniz uygulamaya (ör. WhatsApp) iletilir; bu içerik bize gönderilmez.</p>
 
-      <h2>7. Çocukların Gizliliği</h2>
+      <h2>6. Üçüncü Taraf Servisler</h2>
+      <p>Uygulama yalnızca şu servislerle ve yalnızca ilgili işlev için iletişim kurar: namaz vakitleri için T.C. Diyanet İşleri Başkanlığı verilerine dayanan vakit servisi (yalnızca seçtiğiniz il/ilçe gönderilir); duyurular için OneSignal (<a href="https://onesignal.com/privacy_policy">onesignal.com/privacy_policy</a>); Hatim Halkası için Supabase (<a href="https://supabase.com/privacy">supabase.com/privacy</a>); yakındaki camiler için OpenStreetMap servisleri (Overpass, Nominatim); uygulama güncellemeleri ve uygulama içi puanlama penceresi için Google Play (verdiğiniz puan ve yorum doğrudan Google'a gider, bize iletilmez). Yol tarifi istediğinizde Google Haritalar uygulaması açılır ve kendi gizlilik politikası geçerlidir.</p>
+
+      <h2>7. Veri Paylaşımı ve Satışı</h2>
+      <p>Hiçbir veriniz satılmaz, reklam veya profilleme amacıyla kullanılmaz. Uygulamada reklam ağı veya kullanıcı davranışını izleyen analitik yazılım bulunmaz. Veriler yalnızca yukarıda sayılan servislerle ve yalnızca ilgili işlevin gerektirdiği ölçüde paylaşılır.</p>
+
+      <h2>8. Veri Saklama ve Silme</h2>
+      <p>Konum tercihiniz, bildirim ayarlarınız ve diğer tercihleriniz yalnızca cihazınızda tutulur ve uygulamayı kaldırdığınızda silinir. Bildirim kimliğiniz OneSignal sunucularında saklanır ve uygulamayı kaldırdığınızda geçersiz hale gelir. Hatim Halkası bilgileriniz, halka üyeliğiniz sürdüğü müddetçe saklanır. Bir halkadan ayrıldığınızda üyeliğiniz ve takma adınız silinir, okunmamış cüzleriniz boşa düşer; halkanın son üyesi de ayrıldığında halka tüm bilgileriyle birlikte silinir. Anonim kullanıcı kimliğinizin ve Hatim Halkası'na ait tüm verilerinizin silinmesini istediğiniz zaman aşağıdaki e-posta adresinden talep edebilirsiniz.</p>
+
+      <h2>9. Çocukların Gizliliği</h2>
       <p>VAKTİ ÂLEM, bilerek 13 yaş altı çocuklardan kişisel veri toplamaz.</p>
 
-      <h2>8. Haklarınız</h2>
-      <p>Dilediğiniz zaman konumunuzu değiştbilir veya uygulamayı kaldırarak tüm yerelverilerinizi silebilirsiniz.</p>
+      <h2>10. Haklarınız</h2>
+      <p>Konumunuzu değiştirebilir, bildirimleri kapatabilir, Hatim Halkası'ndan ayrılabilir veya uygulamayı kaldırarak cihazınızdaki tüm verileri silebilirsiniz. 6698 sayılı Kişisel Verilerin Korunması Kanunu ve ilgili mevzuat kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme haklarınızı kullanmak için bize e-posta ile ulaşabilirsiniz.</p>
 
-      <h2>9. İletişim</h2>
-      <p>Bu gizlilik politikasıyla ilgili sohref="mailto:hikmetsenlioglu@gmail.com">hikmetsenlioglu@gmail.com</a></p>
+      <h2>11. İletişim</h2>
+      <p>Bu gizlilik politikası veya verilerinizle ilgili her türlü soru ve talep için: <a href="mailto:hikmetsenlioglu@gmail.com">hikmetsenlioglu@gmail.com</a></p>
     </div>
   </div>
 </body>
